@@ -96,7 +96,7 @@ Visit **http://localhost:5173** in your browser.
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| **Enterprise Admin** | `patilabhay717@gmail.com` | `Abhay@1234` |
+| **Enterprise Admin** | `|  |
 
 *(A 1-click **"Fill Demo"** button is also available directly on the login page.)*
 
